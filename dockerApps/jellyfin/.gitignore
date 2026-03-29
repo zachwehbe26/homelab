@@ -1,0 +1,5 @@
+nano /homelab/dockerApps/jellyfin/.gitignore
+```
+```
+config/
+cache/

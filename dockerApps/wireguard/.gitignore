@@ -1,0 +1,5 @@
+nano /homelab/dockerApps/wireguard/.gitignore
+```
+```
+config/
+wg-easy/
